@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لعبة القوس الجذابة</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</head>
+<body>
+
+    <div id="game-container">
+        <div id="bow-area">
+            <div id="pivot"></div>
+            <div id="bow"></div>
+            <div id="arrow"></div>
+        </div>
+        
+        <div id="target">
+            <div class="ring outer"></div>
+            <div class="ring middle"></div>
+            <div class="ring center"></div>
+        </div>
+
+        <div id="hit-message" class="hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

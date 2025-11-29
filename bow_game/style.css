@@ -1,0 +1,114 @@
+/* تنسيقات عامة */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #1a1a2e; 
+    overflow: hidden;
+    font-family: 'Arial Black', sans-serif; 
+}
+
+#game-container {
+    width: 90%;
+    height: 90%;
+    position: relative;
+    border: 3px solid #333;
+    background-color: #0f0f1d;
+    cursor: crosshair;
+}
+
+/* --- الهدف (Target) --- */
+#target {
+    position: absolute;
+    top: 50%;
+    right: 50px; 
+    transform: translateY(-50%);
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
+}
+
+.ring {
+    position: absolute;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.outer {
+    width: 150px;
+    height: 150px;
+    background-color: #ffffff;
+}
+.middle {
+    width: 100px;
+    height: 100px;
+    background-color: #ff4136; 
+}
+.center {
+    width: 50px;
+    height: 50px;
+    background-color: #ffcc00; 
+}
+
+/* --- القوس والسهم (Bow & Arrow) --- */
+#bow-area {
+    position: absolute;
+    top: 50%;
+    left: 100px; 
+    transform-origin: 0 50%; 
+}
+
+#bow {
+    width: 8px; 
+    height: 180px; 
+    background-color: #a0522d; 
+    border-radius: 4px;
+    position: relative;
+    transform: rotate(0deg); 
+}
+
+#arrow {
+    width: 160px;
+    height: 4px; 
+    background: linear-gradient(to right, #ccc 70%, #ffcc00 100%); 
+    position: absolute;
+    top: 50%;
+    left: 8px; 
+    transform: translateY(-50%);
+    opacity: 0;
+}
+#arrow::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: -5px;
+    width: 0;
+    height: 0;
+    border-top: 7px solid transparent;
+    border-bottom: 7px solid transparent;
+    border-left: 15px solid #ffcc00; 
+}
+
+/* --- رسالة الإصابة الديناميكية --- */
+#hit-message {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #ffcc00; 
+    font-size: 6em; 
+    font-weight: bold;
+    text-shadow: 4px 4px 0 #ff4136, 6px 6px 0 #0f0f1d; 
+    z-index: 100;
+    opacity: 0; 
+    pointer-events: none;
+    line-height: 1;
+}
+
+.hidden {
+    opacity: 0;
+}
