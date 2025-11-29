@@ -1,0 +1,14 @@
+// 1. تحديد العناصر الرئيسية
+const gameContainer = document.getElementById('game-container');
+const bowArea = document.getElementById('bow-area');
+const arrow = document.getElementById('arrow');
+const hitMessage = document.getElementById('hit-message');
+
+// 2. تعريف الإحداثيات الثابتة للعبة
+const targetData = {
+    x: 0, 
+    y: 0,
+    radius: 75 
+};
+
+const pivotD
